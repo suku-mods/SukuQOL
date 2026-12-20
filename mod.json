@@ -1,7 +1,7 @@
 {
   "id": "suku_qol",
   "name": "SukuQOL",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "author": "suku-mods",
   "description": "A general-purpose quality-of-life mod.",
   "main": "main.gd",
@@ -13,6 +13,8 @@
     {"key": "house_button", "label": "Sukusuku House button", "type": "bool", "default": true},
     {"key": "photo_scroll", "label": "Photo mode: scrolling panel", "type": "bool", "default": true},
     {"key": "photo_size", "label": "Photo mode: size slider", "type": "bool", "default": true},
+    {"key": "hit_sound_volume", "label": "Hit sound volume (when your item hits)", "type": "range",
+     "min": 0, "max": 200, "step": 5, "default": 100, "format": "%d%%"},
     {"key": "slider_typing", "label": "Right-click a slider to type a value", "type": "bool", "default": true},
     {"key": "unlock_number_boxes", "label": "Number boxes accept any value", "type": "bool", "default": true},
     {"key": "size_min", "label": "Sukusuku size: minimum (%)", "type": "range",

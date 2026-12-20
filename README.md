@@ -8,6 +8,7 @@ A general-purpose quality-of-life mod for Touhou Sukusuku Racing.
 - Sukusuku House from the pause menu.
 - Sukusuku size in Photo mode.
 - Scrollable Photo mode panel.
+- Hit sound volume (the sound when your item hits somebody).
 - Typed slider values.
 - Any value in number boxes (except the multiplayer port).
 - Any sukusuku size.

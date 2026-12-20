@@ -11,6 +11,7 @@ const FEATURES := [
 	"features/slider_unlocker.gd",
 	"features/house_shortcut.gd",
 	"features/photo_mode.gd",
+	"features/hit_sound_volume.gd",
 ]
 
 var mod_dir: String  # set by the loader: this mod's folder
