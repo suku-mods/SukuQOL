@@ -1,0 +1,24 @@
+{
+  "id": "suku_qol",
+  "name": "SukuQOL",
+  "version": "0.1.0",
+  "author": "suku-mods",
+  "description": "Small comforts: a quit confirmation, the Sukusuku House from the pause menu, sizes in Photo mode and more.",
+  "main": "main.gd",
+  "enabled": true,
+  "loader": "0.1.0",
+  "settings": [
+    {"key": "confirm_quit", "label": "Quit button: ask before quitting", "type": "bool", "default": true},
+    {"key": "confirm_window_close", "label": "Window close / Alt+F4: ask before quitting", "type": "bool", "default": false},
+    {"key": "house_button", "label": "Pause menu at the shrine: Sukusuku House button", "type": "bool", "default": true},
+    {"key": "photo_scroll", "label": "Photo mode: scrolling panel", "type": "bool", "default": true},
+    {"key": "photo_size", "label": "Photo mode: size slider", "type": "bool", "default": true},
+    {"key": "slider_typing", "label": "Right-click a slider to type a value", "type": "bool", "default": true},
+    {"key": "unlock_number_boxes", "label": "Number boxes accept any value", "type": "bool", "default": true},
+    {"key": "size_min", "label": "Sukusuku size: minimum (%)", "type": "range",
+     "min": 5, "max": 50, "step": 1, "default": 10, "format": "%d%%"},
+    {"key": "size_max", "label": "Sukusuku size: maximum (%)", "type": "range",
+     "min": 200, "max": 2000, "step": 10, "default": 500, "format": "%d%%"},
+    {"key": "reset_sizes", "label": "Reset custom sizes", "type": "action"}
+  ]
+}
